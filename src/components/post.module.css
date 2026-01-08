@@ -1,0 +1,516 @@
+/* post.module.css */
+
+/* Main Wrapper */
+.wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1877f2 0%, #0a5fcd 100%);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Logout Button */
+.logout_btn {
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+    padding: 0.625rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background: #1877f2;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(24, 119, 242, 0.3);
+    z-index: 10;
+}
+
+.logout_btn:hover {
+    background: #166fe5;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(24, 119, 242, 0.4);
+}
+
+/* Body Container */
+.body {
+    display: flex;
+    min-height: 100vh;
+    gap: 2rem;
+    padding: 2rem;
+    position: relative;
+}
+
+/* Left Section - Post Form */
+.left_section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Right Section - Show Posts */
+.right_section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 600px;
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.heading {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.subheading {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Post Box */
+.post_box {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+/* Input Group */
+.input_group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+/* Label */
+.label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 0.75rem;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.label_focused {
+    color: #1877f2;
+}
+
+/* Input & Textarea */
+.input,
+.textarea {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    background: #f7fafc;
+    color: #2d3748;
+    box-sizing: border-box;
+}
+
+.input:focus,
+.textarea:focus {
+    outline: none;
+    border-color: #1877f2;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(24, 119, 242, 0.1);
+    transform: translateY(-2px);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: #a0aec0;
+}
+
+.input:hover,
+.textarea:hover {
+    border-color: #cbd5e0;
+}
+
+.textarea {
+    min-height: 180px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* Post Button */
+.post_btn {
+    width: 70%;
+    padding: 1.25rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    background: #1877f2;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    box-shadow: 0 4px 15px rgba(24, 119, 242, 0.3);
+    margin-top: 2rem;
+    letter-spacing: 0.5px;
+}
+
+.post_btn:hover {
+    
+    box-shadow: 0 8px 25px rgba(24, 119, 242, 0.4);
+    background: #166fe5;
+}
+
+.post_btn:active {
+    transform: translateY(-1px);
+}
+
+.btn_text {
+    font-size: 1.05rem;
+}
+
+.btn_icon {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.post_btn:hover .btn_icon {
+    transform: translateX(5px);
+}
+
+/* Right Content */
+.right_content {
+    text-align: center;
+    background: white;
+    padding: 3rem 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 100%;
+}
+
+.right_heading {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1877f2;
+    margin: 0 0 0.75rem 0;
+    letter-spacing: -0.5px;
+}
+
+.right_subheading {
+    font-size: 1rem;
+    color: #6b7280;
+    margin: 0 0 2.5rem 0;
+    font-weight: 400;
+}
+
+/* Show Posts Button */
+.show_posts_btn {
+    width: 100%;
+    padding: 1.25rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    background: #1877f2;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    box-shadow: 0 4px 15px rgba(24, 119, 242, 0.3);
+}
+
+.show_posts_btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(24, 119, 242, 0.4);
+    background: #166fe5;
+}
+
+.show_posts_text {
+    font-size: 1.05rem;
+}
+
+.show_posts_icon {
+    font-size: 1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .body {
+        flex-direction: column;
+        gap: 3rem;
+    }
+    
+    .left_section,
+    .right_section {
+        flex: none;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .body {
+        padding: 1rem;
+    }
+
+    .logout_btn {
+        top: 1rem;
+        right: 1rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .heading {
+        font-size: 1.75rem;
+    }
+
+    .subheading {
+        font-size: 0.9rem;
+    }
+
+    .post_box {
+        padding: 2rem 1.5rem;
+        border-radius: 16px;
+    }
+
+    .textarea {
+        min-height: 150px;
+    }
+
+    .right_content {
+        padding: 2rem 1.5rem;
+    }
+
+    .right_heading {
+        font-size: 1.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .post_box {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .input,
+    .textarea {
+        padding: 0.875rem 1rem;
+    }
+
+    .post_btn,
+    .show_posts_btn {
+        padding: 1rem;
+    }
+
+    .right_content {
+        padding: 1.5rem 1.25rem;
+    }
+}
+.post_item {
+  display: flex;
+  
+
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.title {
+  font-weight: 600;
+  width: 50%;
+}
+
+.content {
+  color: #555;
+    width: 50%;
+}
+
+/* Add these styles to your existing post.module.css */
+
+/* Posts Container */
+.posts_container {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+/* Table Styles */
+.posts_table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.posts_table thead {
+  background: #f8f9fa;
+}
+
+.posts_table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #e0e0e0;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.posts_table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.posts_table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.posts_table td {
+  padding: 12px 16px;
+  vertical-align: top;
+}
+
+.title_cell {
+  font-weight: 600;
+  color: #333;
+  max-width: 200px;
+  word-wrap: break-word;
+}
+
+.content_cell {
+  color: #666;
+  max-width: 300px;
+  word-wrap: break-word;
+  line-height: 1.5;
+}
+
+.actions_cell {
+  white-space: nowrap;
+}
+
+/* Action Buttons */
+.update_btn,
+.delete_btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  
+  margin-right: 8px;
+}
+
+.update_btn {
+  background: #4CAF50;
+  color: white;
+  width: 60%;
+}
+
+.update_btn:hover {
+  background: #45a049;
+  
+  box-shadow: 0 2px 4px rgba(76, 175, 80, 0.3);
+}
+
+.delete_btn {
+  background: #f44336;
+  color: white;
+}
+
+.delete_btn:hover {
+  background: #da190b;
+  
+  box-shadow: 0 2px 4px rgba(244, 67, 54, 0.3);
+}
+
+/* Button Group for form */
+.button_group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.cancel_btn {
+  width: 30%;
+  font-size: 20px;
+  height: 60px;
+  transform: translate(0,16px);
+  border: 1px solid #1877f2;
+  border-radius: 10px;
+  background-color: red;
+  color: white;
+}
+.cancel_btn:hover {
+  background-color: #e03131;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .posts_table {
+    font-size: 12px;
+  }
+  
+  .posts_table th,
+  .posts_table td {
+    padding: 8px 10px;
+  }
+  
+  .update_btn,
+  .delete_btn {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+  
+  .title_cell {
+    max-width: 120px;
+  }
+  
+  .content_cell {
+    max-width: 150px;
+  }
+}
